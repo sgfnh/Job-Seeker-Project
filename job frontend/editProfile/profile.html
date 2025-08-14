@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="styleSheet" href="./profile.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">Job<span>Seeker</span></div>
+      <ul class="nav-links">
+        <li><a href="/dashboard/dashboard.html">Home</a></li>
+        <li><a href="/allJob/job.html">Jobs</a></li>
+        <li><a href="#">Browse</a></li>
+        
+        
+       <li id="profileMenu" class="hidden profile-container">
+        <img id="profile-pic" src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Profile Picture" class="profile-icon" 
+        width="30"
+        onclick="toggleDropdown()">
+       <ul class="dropdown hidden" id="dropdownMenu">
+       <p><i class="fas fa-envelope"></i> <span id="profile-email"></span></p>
+    
+       <li><a href="/editProfile/profile.html">Edit Profile</a></li>
+       <li><a href="#" onclick="logout()">Logout</a></li>
+      </ul>
+      </li>
+      </ul>
+    </nav>
+  </header>
+   <main class="container">
+    <!-- Profile Card -->
+    <section class="profile-card">
+      <div class="profile-header">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Profile Picture" class="profile-pic" id="profile">
+        <div class="profile-info">
+          <h2 id="nam">Patel Merri Stack</h2>
+          <p class="role" id="role"></p>
+          <p class="email"id="email">📧 </p>
+          <p class="phone" id="phone">📞 </p>
+        </div>
+        <button class="edit-btn" id="editBtn">✎</button>
+      </div>
+
+      <div class="skills" id="skills">
+        <span class="skill">Skill</span>
+        
+      </div>
+
+      <div class="resume">
+        <p>Resume:</p>
+        <a href="#" id="href">Download Resume.pdf</a>
+      </div>
+    </section>
+
+    <!-- Applied Jobs -->
+    <section class="applied-jobs">
+      <h3>Applied Jobs</h3>
+      <table>
+        <thead>
+          <tr>
+            
+            <th>Company</th>
+            <th>Job Role</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody id="jobTable">
+          
+        </tbody>
+      </table>
+    </section>
+  </main>
+  <div id="modal" class="modal hidden">
+  <div class="modal-content">
+    
+    <h2>Update Profile</h2>
+    <form id="updateProfileForm" enctype="multipart/form-data">
+     
+      <label>Number</label>
+      <input type="text" id="number" placeholder="Number">
+
+      <label>Bio</label>
+      <textarea id="bio" placeholder="Bio"></textarea>
+
+      <label>Skills</label>
+      <input type="text" id="skills" placeholder="Skills">
+
+      <label>Profile Photo</label>
+      <input type="file" id="profilePhoto" accept="image/*">
+
+      <label>Resume</label>
+      <input type="file" id="resume" accept=".pdf,.doc,.docx">
+
+      <button type="submit">Update</button>
+    </form>
+  </div>
+</div>
+
+
+</body>
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+<script src="./profile.js"></script>
+</html>

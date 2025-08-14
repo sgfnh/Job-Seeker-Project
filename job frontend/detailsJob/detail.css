@@ -1,0 +1,48 @@
+body {
+      font-family: 'Inter', sans-serif;
+      margin: 40px;
+      background: #fff;
+      color: #333;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: auto;
+    }
+
+    h2 {
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    .meta {
+      color: gray;
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+
+    .job-section {
+      margin-bottom: 20px;
+      line-height: 1.6;
+    }
+
+    .job-section strong {
+      display: inline-block;
+      width: 130px;
+    }
+
+    .apply-btn {
+      display: inline-block;
+      padding: 10px 20px;
+      background-color: #6c2bd9;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+      /* float: right;  */
+      margin-top: 20px;
+    }
+
+    hr {
+      margin: 20px 0;
+    }

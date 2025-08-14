@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Recruiter Dashboard - JobHunt</title>
+  <link rel="stylesheet" href="./recu.css">
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+<body>
+  
+  <header>
+  <nav class="navbar">
+      <div class="logo">Job<span>Seeker</span></div>
+      <ul class="nav-links">
+        
+        <li><a href="/createJob/job.html">Jobs</a></li>
+        <li><a href="#" id="showJob" onclick="showJob()">Companies</a></li>
+        
+        <li><a href="#" id="loginBtn" onclick="showLogin()">Login</a></li>
+        <li><a href="#" id="signupBtn" onclick="showSignup()">SignUp</a></li>
+       <li id="profileMenu" class="hidden profile-container">
+  <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png"
+       alt="Profile"
+       width="30"
+       class="profile-icon"
+       onclick="toggleDropdown()" />
+  <ul class="dropdown hidden" id="dropdownMenu">
+    
+    <li><a href="#" onclick="logout()">Logout</a></li>
+  </ul>
+</li>
+        
+        
+      </ul>
+    </nav>
+  </header>
+  <div class="container">
+    <div class="top-bar">
+      <input type="text" placeholder="Filter by name" id="filterInput">
+      <button id="newCompanyBtn">New Company</button>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>logo</th>
+          <th>name</th>
+          <th>Date</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="companyTableBody">
+        
+      </tbody>
+    </table>
+
+    <p class="note">A list of your recently registerd company</p>
+  </div>
+  
+<div id="companyModal" class="modal hidden">
+  <div class="modal-content">
+    <h2>Your Company Name</h2>
+    <p>What would you like to give your company name? You can change this later.</p>
+
+    <form id="companyForm">
+      <label for="companyName">Company Name</label>
+      <input type="text" id="companyName" name="companyName" placeholder="e.g. Microsoft, Infosys..." required />
+
+      <div class="actions">
+        <button type="button" class="cancel-btn" id="cancelBtn">Cancel</button>
+        <button type="submit" class="continue-btn">Continue</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div id="setupModal" class="modal hidden">
+  <div class="modal-content">
+    <button id="backBtn" class="back-btn">← Back</button>
+    <h2>Company Setup</h2>
+
+    <form id="setupForm" enctype="multipart/form-data">
+      <div class="row">
+        <div class="form-group">
+          <label>Company Name</label>
+          <input type="text" id="setupCompanyName" required />
+        </div>
+        <div class="form-group">
+          <label>Description</label>
+          <input type="text" id="setupDescription" required />
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="form-group">
+          <label>Website</label>
+          <input type="url" id="setupWebsite" />
+        </div>
+        <div class="form-group">
+          <label>Location</label>
+          <input type="text" id="setupLocation" />
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Logo</label>
+        <input type="file" name="logo" id="setupLogo" />
+      </div>
+
+      <button type="submit" class="continue-btn">Upload</button>
+    </form>
+    
+  </div>
+</div>
+
+ <div id="setupModa" class="moda hidden">
+  <div class="modal-content">
+    <button id="backBtn" class="back-btn">← Back</button>
+    <h2>Company Setup</h2>
+
+    <form id="setupForm" enctype="multipart/form-data">
+      <div class="row">
+        <div class="form-group">
+          <label>Company Name</label>
+          <input type="text" id="setupCompanyName" required />
+        </div>
+        <div class="form-group">
+          <label>Description</label>
+          <input type="text" id="setupDescription" required />
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="form-group">
+          <label>Website</label>
+          <input type="url" id="setupWebsite" />
+        </div>
+        <div class="form-group">
+          <label>Location</label>
+          <input type="text" id="setupLocation" />
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Logo</label>
+        <input type="file" name="logo" id="setupLogo" accept="image/*"/>
+      </div>
+
+      <button type="submit" class="continue-btn">Upload</button>
+    </form>
+    
+  </div>
+</div> 
+
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="./recu.js"></script>
+</body>
+</html>

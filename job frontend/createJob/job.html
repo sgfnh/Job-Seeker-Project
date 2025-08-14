@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./job.css">
+</head>
+<body>
+    <header>
+  <nav class="navbar">
+      <div class="logo">Job<span>Seeker</span></div>
+      <ul class="nav-links">
+        
+        <li><a href="#" id='showJob' onclick="showJob()">Jobs</a></li>
+        <li><a href="#">Companies</a></li>
+       <li id="profileMenu" class="hidden profile-container">
+  <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png"
+       alt="Profile"
+       width="30"
+       class="profile-icon"
+       onclick="toggleDropdown()" />
+  <ul class="dropdown hidden" id="dropdownMenu">
+    <!-- <li><a href="edit-profile.html">Edit Profile</a></li> -->
+    <li><a href="#" onclick="logout()">Logout</a></li>
+  </ul>
+</li>
+      </ul>
+    </nav>
+  </header>
+  <div class="container">
+    <div class="top-bar">
+      <input type="text" placeholder="Filter by name" id="filterInput">
+      <button id="newJobBtn">New jobs</button>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Company Name</th>
+          <th>Role</th>
+          <th>Date</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="jobsTableBody">
+        
+      </tbody>
+    </table>
+
+    <p class="note">A list of your recently registered companies</p>
+  </div>
+  <!-- Full New Job Modal -->
+<div id="jobModal" class="modal hidden">
+  <div class="modal-content">
+    <button id="jobBackBtn" class="back-btn">← Back</button>
+    <h2>Post a New Job</h2>
+
+    <form id="jobForm">
+      <div class="row">
+        <div class="form-group">
+          <label>Title</label>
+          <input type="text" id="jobTitle" required />
+        </div>
+        <div class="form-group">
+          <label>Description</label>
+          <input type="text" id="jobDescription" required />
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="form-group">
+          <label>Requirements</label>
+          <input type="text" id="jobRequirements" required />
+        </div>
+        <div class="form-group">
+          <label>Salary (in LPA)</label>
+          <input type="number" id="jobSalary" required />
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="form-group">
+          <label>Location</label>
+          <input type="text" id="jobLocation" required />
+        </div>
+        <div class="form-group">
+          <label>Job Type</label>
+          <input type="text" id="jobType" placeholder="Full-Time / Part-Time" required />
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="form-group">
+          <label>Experience Level (in years)</label>
+          <input type="number" id="jobExperience" required />
+        </div>
+        <div class="form-group">
+          <label>No. of Positions</label>
+          <input type="number" id="jobPositions" required />
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Select a Company</label>
+        <select id="jobCompanySelect" required>
+          
+        </select>
+      </div>
+
+      <button type="submit" class="continue-btn">Post New Job</button>
+    </form>
+  </div>
+</div>
+
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="./job.js"></script>
+</body>
+</html>

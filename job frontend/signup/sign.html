@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Signup - JobHunt</title>
+  <link rel="stylesheet" href="sign.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">Job<span>Seeker</span></div>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="/alljob/job.html">Jobs</a></li>
+      <li><a href="#">Browse</a></li>
+      <li><a href="/login/login.html">Login</a></li>
+      <li><button class="signup-btn">Signup</button></li>
+    </ul>
+  </nav>
+
+  <div class="signup-container">
+    <form id="signupForm">
+      <h2>Sign Up</h2>
+
+      <input type="text" placeholder="Full Name" name="name" id="name" required />
+      <input type="email" placeholder="Email" name="email" id="email" required />
+      <input type="tel" placeholder="Phone Number" name="phone" id="phone" required />
+      <input type="password" placeholder="Password" name="password" id="password" required />
+
+      <div class="radio-group">
+        <label><input type="radio" name="userType" value="student" required /> Student</label>
+        <label><input type="radio" name="userType" value="recruiter" required /> Recruiter</label>
+      </div>
+
+      <div class="file-upload">
+        <label>Profile</label>
+        <input type="file" name="profile" id="profile"/>
+      </div>
+
+      <button type="submit" class="submit-btn">Sign Up</button>
+      <p>Already have an account? <a href="#">Login</a></p>
+    </form>
+  </div>
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="sign.js"></script>
+</body>
+</html>

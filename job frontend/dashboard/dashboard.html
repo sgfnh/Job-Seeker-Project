@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JobHunt</title>
+  <link rel="stylesheet" href="./dashboard.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">Job<span>Seeker</span></div>
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="/allJob/job.html">Jobs</a></li>
+        <li><a href="#">Browse</a></li>
+        
+        <li><a href="#" id="loginBtn" onclick="showLogin()">Login</a></li>
+        <li><a href="#" id="signupBtn" onclick="showSignup()">SignUp</a></li>
+       <li id="profileMenu" class="hidden profile-container">
+        <img id="profile-pic" src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Profile Picture" class="profile-icon" 
+        width="30"
+        onclick="toggleDropdown()">
+       <ul class="dropdown hidden" id="dropdownMenu">
+       <p><i class="fas fa-envelope"></i> <span id="profile-email"></span></p>
+    
+       <li><a href="/editProfile/profile.html">Edit Profile</a></li>
+       <li><a href="#" onclick="logout()">Logout</a></li>
+      </ul>
+      </li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <p class="badge">No. 1 Job Seeker Website</p>
+    <h1>Search, Apply &<br><span>Get Your Dream Jobs</span></h1>
+    <p class="subtitle">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+    <div class="search-bar">
+      <input type="text" id="searchJob" placeholder="Find your dream job..." />
+      <button><i class="search-icon" id="searchIcon">🔍</i></button>
+    </div>
+    <div class="roles">
+      <a href="#">Frontend Developer</a>
+      <a href="#">Backend Developer</a>
+      <a href="#">Data Engineer</a>
+    </div>
+  </section>
+  <div class="hidden search" id="searchMenu">
+    <h2>Search Results (<span id="result-count">0</span>)</h2>
+    <div id="results-container" class="results-container"></div>
+    <p id="no-results" style="display:none; color: red;">No results found</p>
+  </div>
+  
+  
+
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="./dashboard.js"></script>
+</body>
+</html>

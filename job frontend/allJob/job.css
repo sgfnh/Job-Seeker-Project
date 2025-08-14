@@ -1,0 +1,157 @@
+ *{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+}
+
+header {
+  background: #fff;
+  box-shadow: 0 1px 5px rgba(0,0,0,0.1);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.logo span {
+  color: crimson;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #333;
+}
+
+
+.profile-container {
+  position: relative;
+}
+
+
+.profile-icon {
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+.dropdown {
+  position: absolute;
+  top: 40px;
+  right: 0;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  list-style: none;
+  padding: 0.5rem 0;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  border-radius: 5px;
+  min-width: 120px;
+  z-index: 100;
+}
+
+.dropdown li {
+  padding: 0.5rem 1rem;
+}
+
+.dropdown li:hover {
+  background-color: #f0f0f0;
+}
+
+.dropdown li a {
+  text-decoration: none;
+  color: #333;
+  display: block;
+}
+.hidden {
+  display: none;
+} 
+
+.results-container {
+  display: flex;
+  flex-direction: row;
+  flex-wrap:wrap;
+ 
+  gap: 1rem;
+  margin-top: 1rem;
+  
+}
+
+.job-card {
+  
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  
+  
+}
+
+.job-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.job-header img {
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+}
+
+.job-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.job-tags {
+  display: flex;
+  gap: 1rem;
+  margin: 0.5rem 0;
+}
+
+.job-tags span {
+  background: #eee;
+  padding: 0.3rem 0.6rem;
+  border-radius: 5px;
+  font-size: 0.9rem;
+}
+
+.job-buttons {
+  display: flex;
+  gap: 1rem;
+}
+
+.job-buttons button {
+  border: none;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.save-btn {
+  background-color: purple;
+  color: white;
+}
+
+.details-btn {
+  background-color: transparent;
+  border: 1px solid #aaa;
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="styleSheet" href="./applicants.css">
+</head>
+<body>
+    <header>
+  <nav class="navbar">
+      <div class="logo">Job<span>Seeker</span></div>
+      <ul class="nav-links">
+        
+        <li><a href="#" id='showJob' onclick="showJob()">Jobs</a></li>
+        <li><a href="#">Companies</a></li>
+       <li id="profileMenu" class="hidden profile-container">
+  <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png"
+       alt="Profile"
+       width="30"
+       class="profile-icon"
+       onclick="toggleDropdown()" />
+  <ul class="dropdown hidden" id="dropdownMenu">
+    <!-- <li><a href="edit-profile.html">Edit Profile</a></li> -->
+    <li><a href="#" onclick="logout()">Logout</a></li>
+  </ul>
+</li>
+      </ul>
+    </nav>
+  </header>
+  <main class="container">
+    <h2>Applicants <span id="count">(0)</span></h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Full Name</th>
+          <th>Email</th>
+          <th>Contact</th>
+          <th>Resume</th>
+          
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="applicantsTableBody">
+        
+      </tbody>
+    </table>
+    <p class="note">A list of your recent applied users</p>
+  </main>
+
+</body>
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+<script src="./applicants.js"></script>
+</html>

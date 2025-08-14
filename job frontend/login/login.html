@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login - JobHunt</title>
+  <link rel="stylesheet" href="./login.css" />
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">Job<span>Seeker</span></div>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Jobs</a></li>
+      <li><a href="#">Browse</a></li>
+      <!-- <li><a href="#">Login</a></li> -->
+      <li><button class="login-btn">Login</button></li>
+      <li><a href="#">Signup</a></li>
+    </ul>
+  </nav>
+
+  <div class="login-container">
+    <form id="loginForm">
+      <h2>Login</h2>
+
+      <input type="email" placeholder="Email" name="email" id="email" required />
+      <input type="password" placeholder="Password" name="password" id="password" required />
+      <div class="radio-group">
+        <label><input type="radio" name="userType" value="student" required /> Student</label>
+        <label><input type="radio" name="userType" value="recruiter" required /> Recruiter</label>
+      </div>
+
+      <button type="submit" class="submit-btn">Login</button>
+      <p>Don't have an account? <a href="signup.html">Signup</a></p>
+    </form>
+  </div>
+
+  <script src="./login.js"></script>
+</body>
+</html>
